@@ -1,0 +1,73 @@
+uploads = []
+
+[[generated]]
+id = "cGghAleK0CbQmc35x8Ekb"
+uri = "file://artifacts/imatter-academy/public/images/hero.png"
+type = "image"
+title = "Hero background image"
+
+[[generated]]
+id = "t9HSBl_ZuRWUS4qGeWNid"
+uri = "file://artifacts/imatter-academy/public/images/mission-bg.png"
+type = "image"
+title = "Mission strip background"
+
+[[generated]]
+id = "hl-OfmJwNxVlPpm6ngZvz"
+uri = "file://artifacts/imatter-academy/public/images/leadership.png"
+type = "image"
+title = "Leadership program"
+
+[[generated]]
+id = "_SaPfVw56wWog3zcntT14"
+uri = "file://artifacts/imatter-academy/public/images/mentorship.png"
+type = "image"
+title = "Mentorship program"
+
+[[generated]]
+id = "Xz8L0R5oyPWvJMEBxextf"
+uri = "file://artifacts/imatter-academy/public/images/finance.png"
+type = "image"
+title = "Financial empowerment"
+
+[[generated]]
+id = "oqoXhdk4g1LsIzSB2_-iY"
+uri = "file://artifacts/imatter-academy/public/images/entrepreneur.png"
+type = "image"
+title = "Entrepreneurship program"
+
+[[generated]]
+id = "c72euUco0IoKSwKrwAfEO"
+uri = "file://artifacts/imatter-academy/public/images/conference.png"
+type = "image"
+title = "Leadership conference"
+
+[[generated]]
+id = "V0nkG068p1SsTck2dNCbt"
+uri = "file://artifacts/imatter-academy/public/images/about-team.png"
+type = "image"
+title = "About us team"
+
+[[generated]]
+id = "XMCOxLuwS9xxgaOj7Rn0r"
+uri = "file://artifacts/imatter-academy/public/images/partners.png"
+type = "image"
+title = "Community partners meeting"
+
+[[generated]]
+id = "1XM6oLvSrVOMc9MiRhsF6"
+uri = "file://artifacts/imatter-academy/public/images/news-1.png"
+type = "image"
+title = "News article youth"
+
+[[outputs]]
+id = "C5VuibHODQy7htMVgEdDr"
+uri = "file://artifacts/imatter-academy/public/images/news-2.png"
+type = "image"
+title = "volunteers working together on a community service project outdoors"
+
+[[outputs]]
+id = "nx3MPFYHHpLFdtpdCr7IT"
+uri = "file://artifacts/imatter-academy/public/images/news-3.png"
+type = "image"
+title = "students participating in a hands on workshop in a modern classroom"
